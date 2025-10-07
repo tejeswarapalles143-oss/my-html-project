@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Alex | Squad Titans</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .profile-container {
+      max-width: 500px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 2px 8px #aab1c61a;
+      padding: 28px 32px;
+    }
+    .profile-header {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .profile-avatar {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      border: 3px solid #21cdea;
+      object-fit: cover;
+      background: #f3f7fa;
+    }
+    .profile-name-role {
+      flex-grow: 1;
+    }
+    .profile-name {
+      font-size: 2rem;
+      color: #23b3d4;
+      margin: 0 0 6px 0;
+    }
+    .profile-role {
+      font-size: 1.15rem;
+      color: #777c93;
+    }
+    table.profile-info {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+      color: #2e3a59;
+    }
+    table.profile-info th,
+    table.profile-info td {
+      padding: 10px 12px;
+      border-bottom: 1px solid #dae1ef;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.profile-info th {
+      width: 40%;
+      font-weight: 600;
+      background: #f1f5fa;
+      color: #21598e;
+    }
+    .profile-back {
+      display: block;
+      margin-bottom: 20px;
+      color: #2157dd;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .profile-footer {
+      margin-top: 18px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #8899a4;
+    }
+    @media (max-width: 450px) {
+      .profile-header {
+        flex-direction: column;
+        align-items: center;
+      }
+      table.profile-info th {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="index(2).html" class="profile-back">&larr; Back to Squad Site</a>
+  <div class="profile-container">
+    <div class="profile-header">
+      <img
+        class="profile-avatar"
+        src="https://plus.unsplash.com/premium_photo-1689977968861-9c91dbb16049?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHJvZmlsZSUyMHBpY3R1cmV8ZW58MHx8MHx8fDA%3D"
+        alt="Alex Avatar"
+      />
+      <div class="profile-name-role">
+        <h1 class="profile-name">Alex</h1>
+        <p class="profile-role">Team Lead, Squad Titans</p>
+      </div>
+    </div>
+    <table class="profile-info">
+      <tr>
+        <th>Email</th>
+        <td>alex.titans@kalvium.com</td>
+      </tr>
+      <tr>
+        <th>Strengths</th>
+        <td>Leadership, React, Project Management</td>
+      </tr>
+      <tr>
+        <th>About</th>
+        <td>
+          Alex leads Squad Titans with passion for frontend magic and teamwork. Enjoys tackling big challenges, organizing hackathons,
+          and mentoring members.
+        </td>
+      </tr>
+      <tr>
+        <th>Current Focus</th>
+        <td>Overseeing Chemistry Lab app, reviewing profile pages, running daily standups.</td>
+      </tr>
+    </table>
+    <div class="profile-footer">Phase 4 | Kalvium Community</div>
+  </div>
+</body>
+</html>
